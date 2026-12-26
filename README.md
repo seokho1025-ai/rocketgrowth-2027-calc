@@ -87,7 +87,7 @@
 결과 아래의 두 영역은 기본적으로 숨겨져 있습니다. `index.html`의 `rg-ui`에서 다음 설정을 찾습니다.
 
 ```js
-const MONETIZATION = { coupangPartnersUrl: '', kmongUrl: 'https://kmong.com/@%EA%BB%8C%ED%82%A4' };
+const MONETIZATION = { coupangPartnersUrl: 'https://link.coupang.com/a/jNyxQhkcQS', kmongUrl: 'https://kmong.com/@%EA%BB%8C%ED%82%A4' };
 ```
 
 - `coupangPartnersUrl`에 실제 발급받은 쿠팡 파트너스 링크를 넣습니다. 링크의 `rel="sponsored noopener"`와 바로 아래 공정위 광고 고지 문구를 유지합니다.
