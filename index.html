@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#006c60">
+<title>쿠팡 로켓그로스 수수료·판매자 손익 계산기 — 2027 프로모션 종료·반품 비용 대비(무료)</title>
+<meta name="description" content="쿠팡 로켓그로스 수수료와 물류비를 내 상품 숫자로 넣어 2027년 2월 정가 전환 전후의 판매자 손익(건당·월 순이익)을 계산합니다. 판매자배송 비교, 쿠팡 반품 비용 기준 세이버 본전 건수, 손익분기 판매가와 가격 인상액까지 로그인 없이 무료로 확인하세요.">
+<meta name="keywords" content="쿠팡 로켓그로스 수수료,쿠팡 판매자 손익,쿠팡 반품 비용,로켓그로스 정가 전환,세이버 본전,판매자배송 비교,판매자서비스이용료,계약 동의">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23006c60'/%3E%3Cpath d='M9 9h14v3H9zM9 14.5h14v3H9zM9 20h9v3H9z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="canonical" href="https://seokho1025-ai.github.io/rocketgrowth-2027-calc/">
+<meta property="og:url" content="https://seokho1025-ai.github.io/rocketgrowth-2027-calc/">
+<meta property="og:title" content="쿠팡 로켓그로스 2027 수수료·손익 계산기">
+<meta property="og:description" content="정가 전환 전후 손익, 판매자배송 비용과 세이버 본전을 비교하세요.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="로켓그로스 손익 점검기">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "쿠팡 로켓그로스 2027 계약·프로모션 종료 손익 점검기",
+      "description": "쿠팡 로켓그로스 수수료와 물류비를 내 상품 숫자로 넣어 2027년 2월 정가 전환 전후의 판매자 손익을 비교하는 무료 계산기",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "dateModified": "2026-12-26",
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "KRW"
+      },
+      "url": "https://seokho1025-ai.github.io/rocketgrowth-2027-calc/",
+      "inLanguage": "ko"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "쿠팡 로켓그로스 수수료는 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "고객 최종 결제액에 카테고리 요율을 곱합니다. 20,000원에 10.8%를 적용하면 2,160원이고 VAT 별도라면 2,376원입니다. 입출고비와 배송비는 따로 더합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "쿠팡 판매자 손익에서 마진율은 무엇인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "판매가에서 수수료·물류비·원가를 뺀 건당 공헌이익을 판매가로 나눈 비율입니다. 20,000원에서 2,376원, 2,420원, 8,000원을 빼면 7,204원이 남고 마진율은 36.0%입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "로켓그로스 프로모션 종료를 2027년 2월 1일로 가정하면 얼마나 줄어드나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "소형 기본값에서 물류비가 2,420원에서 4,565원으로 오르면 건당 2,145원, 월 300개 기준 643,500원이 줄어듭니다. 종료·연장 여부는 Wing에서 확인하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "쿠팡 반품 비용은 어떤 금액을 넣나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "최근 3개월간 회수·재입고 실청구액의 월평균을 입력하세요. 무료분을 뺀 청구액이 3개월 합계 90,000원이면 월 30,000원입니다. 보관비는 따로 넣습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "로켓그로스 세이버 99,000원 본전은 반품 몇 건인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보관비 없이 월 20건 무료, 이후 건당 3,000원이라면 유료 33건을 더한 월 53건입니다. 구독료가 108,900원이라면 월 57건부터입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "판매자서비스이용료 55,000원은 언제 붙나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "월매출 100만원 이상으로 가정합니다. 20,000원에 49개면 98만원으로 0원, 50개면 100만원으로 55,000원입니다. 가전 등은 500만원 기준을 선택할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "로켓그로스와 판매자배송 비교 시 어떤 비용을 보나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "택배비 3,000원과 포장비 500원의 합계 3,500원을 로켓그로스 물류비와 비교합니다. 소형 기본값에서는 프로모션 때 로켓그로스가 1,080원, 정가일 때 판매자배송이 1,065원 유리합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "2027-01-31 계약 동의 전에 무엇을 확인하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Wing에서 계약 대상과 최근 180일 무판매 상품 조건을 확인하세요. 미동의 시 2월 28일까지 반출할 재고와 3월 1일 자동 반출 비용 부담을 점검하세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "정가 전환 후 건당 이익을 유지하려면 얼마에 팔아야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "기본값에서 원가 8,000원, 정가 물류비 4,565원, 목표 이익 7,204원을 더하고 0.8812로 나누면 약 22,434원입니다. 현재보다 2,434원 높은 가격입니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#f5f7f7;--paper:#fff;--ink:#172c32;--muted:#52666b;--line:#dce4e4;--a:#006c60;--soft:#e5f5f0;--loss:#b52f36;--amber:#925100}
+@media(prefers-color-scheme:dark){
+:root{--bg:#11191d;--paper:#19252a;--ink:#f0f7f7;--muted:#b7c6ca;--line:#394b52;--a:#75dfca;--soft:#183a36;--loss:#ff999d;--amber:#ffca78}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;letter-spacing:-.025em;font-variant-numeric:tabular-nums;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:1120px;margin:auto;padding:24px 14px 56px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.35;letter-spacing:-.045em}
+h1{font-size:clamp(25px,3vw,36px);margin:16px 0 8px}
+h2{font-size:23px;margin:32px 0 12px}
+h3,summary{font-size:18px;font-weight:750}
+small,.note,footer,.help{font-size:14px;color:var(--muted)}
+a,.accent,.brand{color:var(--a)}
+button,input,select{font:inherit;color:inherit;accent-color:var(--a)}
+button,select,summary,label[for],input[type=checkbox]{cursor:pointer}
+button,a,summary{min-height:44px}
+a{display:inline-flex;align-items:center}
+button,input[type=text],select{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:9px 12px;min-height:46px}
+button{font-weight:650}
+button:hover,select:hover,input:hover{border-color:var(--a)}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.top,.brand,.headline,.check,.actions,.pair,.band{display:flex;align-items:center;gap:8px}
+.top,.band,.pair{justify-content:space-between;flex-wrap:wrap}
+.brand{font-weight:750}
+#deadline{font-size:14px;color:var(--a);background:var(--soft);border-radius:12px;padding:7px 12px;font-weight:650}
+.card,#hero{background:var(--paper);border:1px solid var(--line);padding:16px;border-radius:17px;box-shadow:0 3px 8px #12373504}
+#hero{margin-top:22px;padding:0;overflow:hidden}
+.compare{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:6px;padding:20px 12px}
+.compare article{display:grid;gap:6px}
+.caption{font-size:13px;min-height:3.1em;font-weight:650}
+.big{font-size:clamp(23px,6.8vw,46px);line-height:1.2;letter-spacing:-.05em}
+.big i{font-size:.53em;font-style:normal;margin-left:2px}
+.arrow{font-size:20px;color:var(--muted)}
+.track{height:6px;background:var(--bg);border-radius:8px;overflow:hidden;margin:5px 0}
+.track b{display:block;height:100%;background:var(--ink);border-radius:8px}
+.track .current{background:var(--a)}
+.compare small{font-size:12px}
+.band{background:var(--soft);padding:13px 16px;font-size:15px;color:var(--a)}
+.band strong{font-size:18px}
+#alerts p{margin-top:8px;font-size:14px}
+.warn,.negative{color:var(--loss);font-weight:700}
+.amber{color:var(--amber);font-weight:650}
+.info{color:var(--muted)}
+.banner{margin-bottom:14px;font-size:14px;border-left:3px solid var(--a);padding-left:12px}
+.cards,.fields{display:grid;gap:14px}
+.fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;margin-top:10px}
+.wide{grid-column:1/-1}
+h3 span{color:var(--a);font-size:15px;margin-right:10px}
+.headline,.check{font-size:14px;font-weight:600;gap:0}
+.check label{display:flex;align-items:center;gap:9px;min-height:44px}
+.check input{flex:none;width:20px;height:20px;margin:0}
+.helpBtn{background:none;border:none;color:var(--muted);font-size:17px;flex:none;padding:0;width:44px;height:44px;min-height:44px;margin-right:-4px}
+.help{padding:8px;background:var(--soft);border-radius:8px;margin-bottom:6px}
+.entry{position:relative}
+.entry span{position:absolute;right:10px;top:11px;color:var(--muted);pointer-events:none;font-size:14px}
+input[type=text],select{width:100%;font-size:16px;background:var(--bg)}
+input[type=text]{text-align:right;padding:8px 32px 8px 5px;font-weight:600}
+select{text-overflow:ellipsis}
+.card .note{margin-top:10px}
+.tableWrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:14px;font-size:13px}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:8px 2px}
+td{white-space:nowrap}
+th:first-child{text-align:left;width:36%;font-weight:500}
+thead, .pair span{color:var(--muted)}
+.em{color:var(--a);background:var(--soft);font-weight:700}
+.pair{border-bottom:1px solid var(--line);padding:10px 0;font-size:14px}
+.pair b{margin-left:auto;text-align:right}
+.highlight{background:var(--soft);color:var(--a);padding:16px;border-radius:10px;margin-top:16px}
+.highlight strong{display:block;font-size:24px}
+.actions{margin:18px 0;flex-wrap:wrap;justify-content:flex-end}
+.actions button{padding:8px 10px;font-size:14px}
+.primary{background:var(--a);color:var(--paper)}
+#copyStatus{margin-right:auto}
+#manual{width:100%;height:100px}
+details.card,footer{margin-top:20px}
+summary{padding:10px 0}
+li{margin:8px 0}
+ul{padding-left:20px}
+#faq summary{font-size:16px;padding:15px 0}
+#faq details{border-bottom:1px solid var(--line)}
+#faq p{color:var(--muted);padding-bottom:16px}
+footer nav{display:flex;gap:0 16px;flex-wrap:wrap;margin-bottom:10px}
+.printOnly{display:none}
+.miniBar{display:none}
+@media(max-width:859px){
+.miniBar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:5;gap:10px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 6px 18px #0000001f;padding:8px 10px 8px 14px;font-size:13px;font-weight:650}
+.miniBar span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.miniBar a{flex:none;min-height:40px;padding:0 12px;border-radius:9px;background:var(--a);color:var(--paper);text-decoration:none;font-size:13px;font-weight:700}
+body.hasMini main{padding-bottom:92px}}
+@media(min-width:600px){
+main{padding:36px 20px 60px}
+.compare,.band{padding:24px 32px;gap:32px}
+.caption{min-height:auto;font-size:16px}
+.compare small{font-size:15px}
+.arrow{font-size:30px}
+.band{padding-block:15px}
+.card{padding:22px}
+table,.pair{font-size:15px}
+.fields{column-gap:16px}}
+@media(min-width:860px){
+.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.compare{gap:58px;padding:30px 42px}
+.band{padding-inline:42px}
+.card{padding:24px}}
+@page{size:A4 portrait;margin:10mm}
+@media print{
+:root{color-scheme:light;--paper:white;--bg:white;--line:#ccc;--ink:black;--muted:#333;--a:#064e45;--soft:#eee;--loss:#991b1b;--amber:#78350f;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+main{padding:0}
+#inputs,.actions,#checklist,#offers,#faq,footer,.brand,#manualBox,#strip,.miniBar{display:none}
+.printOnly{display:block;font-size:9pt;color:#333;margin:2px 0 6px}
+body,table,.pair,.note,#alerts p,.compare small,.caption,.printOnly{font-size:8.5pt}
+h1{font-size:14pt;margin:2px 0}
+h2{font-size:10pt;margin:4px 0 2px}
+h3,.band strong,.highlight strong{font-size:10.5pt;margin:2px 0 4px}
+#hero{margin-top:8px}
+table{margin-top:6px}
+.card .note{margin-top:5px}
+.cards{grid-template-columns:1fr 1fr;gap:6px}
+.card,#hero{break-inside:avoid;padding:6px 8px;margin-top:3px}
+.compare{padding:4px 8px;gap:12px}
+.band{padding:4px 8px}
+.highlight{padding:4px 6px;margin-top:6px}
+.big{font-size:16pt}
+th,td,.pair{padding:1.5px 0}
+.track{display:none}
+#details .pair{font-size:8.5pt}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p id="strip" class="amber" hidden>프로모션 종료·연장 여부가 공지와 다를 수 있음 — Wing 공지 확인</p>
+<div class="top"><div class="brand"><svg width="30" height="32" viewBox="0 0 30 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M15 2 28 9v14l-13 7L2 23V9Z M2 9l13 7 13-7M15 16v14M8 6l13 7v6"/></svg>판매자 손익 계산기</div><div id="deadline" aria-live="polite"></div></div>
+<h1>쿠팡 로켓그로스 2027 계약·프로모션 종료 손익 점검기</h1>
+<p class="note">쿠팡 공식 자료 기준 · 2026-12-26 확인 · 내 상품 숫자로 직접 수정 · 파일 업로드·로그인 없음</p>
+<p id="printMeta" class="printOnly"></p>
+</header>
+<noscript>계산하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+<section aria-live="polite"><h2 class="sr">손익 요약</h2><div id="hero"></div><div id="alerts"></div></section>
+<section id="inputs"><h2>내 상품 정보</h2>
+<p class="banner">공개 수수료표는 오래되었을 수 있으니 Wing에서 내 요율을 확인하고, 확인한 숫자를 직접 넣어 보세요.</p>
+<div id="forms" class="cards"></div>
+<p class="note">입력값은 이 브라우저에만 저장됩니다. 초기화하면 저장된 값을 지웁니다.</p></section>
+<section id="results"><h2>손익 상세</h2><div class="cards" id="details"></div></section>
+<div class="actions"><span id="copyStatus" role="status"></span><button id="copy" class="primary">결과 복사</button><button id="print">인쇄/PDF</button><button id="reset">초기화</button></div>
+<div id="manualBox" hidden><label for="manual">선택된 결과를 직접 복사하세요.</label><textarea readonly id="manual"></textarea></div>
+<div id="miniBar" class="miniBar" hidden><span id="miniText"></span><a href="#hero">요약 보기</a></div>
+<aside id="offers">
+<!-- 발급된 파트너스 주소만 설정합니다. 광고 고지는 링크 바로 아래에 유지합니다. -->
+<div class="card" id="partners" hidden><a target="_blank" rel="sponsored noopener noreferrer">판매자배송 준비물 모음 · 라벨프린터, 스캐너, 저울, 포장재 (쿠팡 파트너스)</a><p>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p></div>
+<!-- 크몽 상품 등록 후 공개 주소를 설정하면 표시됩니다. -->
+<div class="card" id="kmong" hidden><a target="_blank" rel="noopener noreferrer">바뀐 가격과 구성에 맞춰 상세페이지·랜딩 제작을 크몽에서 의뢰하기</a></div>
+</aside>
+<details id="checklist" class="card"><summary>계약·재고 점검표</summary><ul>
+<li>2027-01-31까지 새 계약 동의 여부 확인</li>
+<li>미동의 시 2027-02-28까지 재고 반출 준비 (미반출 시 03-01 자동 반출, 비용 판매자 부담)</li>
+<li>최근 180일 무판매 상품과 상품별 사전 승인 조건 확인</li>
+<li>판매자배송·스마트스토어 대체 상품 등록 준비</li>
+<li>월매출 100만원 경계에서 판매자서비스이용료 55,000원 확인</li>
+<li>14,000원 미만 저가 상품 할인 종료 예정일(2027-01-31)과 연장 여부 확인</li>
+</ul><p class="note">적용 대상과 일정은 Wing 계약서 원문을 확인하세요.</p></details>
+<section id="faq"><h2>자주 묻는 질문</h2>
+<details><summary>쿠팡 로켓그로스 수수료는 어떻게 계산하나요?</summary><p>고객 최종 결제액에 카테고리 요율을 곱합니다. 20,000원에 10.8%를 적용하면 2,160원이고 VAT 별도라면 2,376원입니다. 입출고비와 배송비는 따로 더합니다.</p></details>
+<details><summary>쿠팡 판매자 손익에서 마진율은 무엇인가요?</summary><p>판매가에서 수수료·물류비·원가를 뺀 건당 공헌이익을 판매가로 나눈 비율입니다. 20,000원에서 2,376원, 2,420원, 8,000원을 빼면 7,204원이 남고 마진율은 36.0%입니다.</p></details>
+<details><summary>로켓그로스 프로모션 종료를 2027년 2월 1일로 가정하면 얼마나 줄어드나요?</summary><p>소형 기본값에서 물류비가 2,420원에서 4,565원으로 오르면 건당 2,145원, 월 300개 기준 643,500원이 줄어듭니다. 종료·연장 여부는 Wing에서 확인하세요.</p></details>
+<details><summary>쿠팡 반품 비용은 어떤 금액을 넣나요?</summary><p>최근 3개월간 회수·재입고 실청구액의 월평균을 입력하세요. 무료분을 뺀 청구액이 3개월 합계 90,000원이면 월 30,000원입니다. 보관비는 따로 넣습니다.</p></details>
+<details><summary>로켓그로스 세이버 99,000원 본전은 반품 몇 건인가요?</summary><p>보관비 없이 월 20건 무료, 이후 건당 3,000원이라면 유료 33건을 더한 월 53건입니다. 구독료가 108,900원이라면 월 57건부터입니다.</p></details>
+<details><summary>판매자서비스이용료 55,000원은 언제 붙나요?</summary><p>월매출 100만원 이상으로 가정합니다. 20,000원에 49개면 98만원으로 0원, 50개면 100만원으로 55,000원입니다. 가전 등은 500만원 기준을 선택할 수 있습니다.</p></details>
+<details><summary>로켓그로스와 판매자배송 비교 시 어떤 비용을 보나요?</summary><p>택배비 3,000원과 포장비 500원의 합계 3,500원을 로켓그로스 물류비와 비교합니다. 소형 기본값에서는 프로모션 때 로켓그로스가 1,080원, 정가일 때 판매자배송이 1,065원 유리합니다.</p></details>
+<details><summary>2027-01-31 계약 동의 전에 무엇을 확인하나요?</summary><p>Wing에서 계약 대상과 최근 180일 무판매 상품 조건을 확인하세요. 미동의 시 2월 28일까지 반출할 재고와 3월 1일 자동 반출 비용 부담을 점검하세요.</p></details>
+<details><summary>정가 전환 후 건당 이익을 유지하려면 얼마에 팔아야 하나요?</summary><p>기본값에서 원가 8,000원, 정가 물류비 4,565원, 목표 이익 7,204원을 더하고 0.8812로 나누면 약 22,434원입니다. 현재보다 2,434원 높은 가격입니다.</p></details>
+</section>
+<footer><h2>출처·기준</h2><p>자료 확인일 2026-12-26 · 공개 요금표와 개편 안내 기준</p><nav aria-label="참고 자료">
+<a href="https://shopcafe.cafe24.com/mp/board/notice/front/popview?board_no=15461" target="_blank" rel="noopener noreferrer">Wing 신규 계약 공지 사본 ↗</a>
+<a href="https://marketplace.coupang.com/rocketgrowth-fee-after-zerocostpromotion" target="_blank" rel="noopener noreferrer">쿠팡 로켓그로스 비용·수수료 ↗</a>
+<a href="https://marketplace.coupang.com/mba/fulfillment" target="_blank" rel="noopener noreferrer">쿠팡 배송 방법 비교 ↗</a>
+<a href="https://marketplace.coupang.com/rg-promotion/saverpack-benefit" target="_blank" rel="noopener noreferrer">쿠팡 세이버 혜택 ↗</a>
+<a href="https://marketplace.coupang.com/guide-blog/guide-news6" target="_blank" rel="noopener noreferrer">쿠팡 수수료 안내 ↗</a>
+<a href="https://www.percenty.co.kr/blog/rocket-growth-fee-revision-key-details-sellers-need-to-know" target="_blank" rel="noopener noreferrer">퍼센티 요금 개편 ↗</a>
+<a href="https://oscsnm.com/rocket-growth-cost-guide-2026/" target="_blank" rel="noopener noreferrer">OSC 비용 총정리 ↗</a>
+<a href="https://marketkok.co.kr/guide/로켓그로스-세이버-본전-반품-건수" target="_blank" rel="noopener noreferrer">마켓콕 세이버 본전 ↗</a>
+</nav><p>참고용 추정치이며 쿠팡·쿠팡풀필먼트서비스와 제휴·보증 관계 없는 독립 도구입니다. 실제 적용 요율·비용은 쿠팡 Wing 공식 공지·계약서를 반드시 확인하세요. 세무·회계 자문이 아닙니다. 이 도구는 절약·수익을 보장하지 않습니다.</p></footer>
+</main>
+<script id="rg-core">
+(() => {
+'use strict';
+const VERSION='1.0', DEADLINE_ISO='2027-01-31', DEADLINE_END_KST='2027-01-31T23:59:59+09:00';
+const CATEGORIES={
+ '순금·골드바':4,'모니터':4.5,'컴퓨터·태블릿PC':5,'냉난방가전·쌀·잡곡':5.8,
+ '분유·기저귀':6.4,'게임':6.8,'영양제':7.6,'가전디지털':7.8,
+ '생활용품(대분류 기본, 자료 엇갈림)':7.8,'뷰티':9.6,'출산·유아 / 자동차용품':10,
+ '패션의류·잡화·신발':10.5,'식품(가공)':10.6,
+ '가구·홈인테리어·주방·반려동물·문구·도서·스포츠·완구':10.8,'면·라면':10.9,'직접 입력':null
+};
+// 세 변 합, 무게, 프로모션 입출고·배송, 정가 입출고·배송
+const SIZES={
+ '극소형':[80,2,600,1350,1650,2200],'소형':[100,5,650,1550,1750,2400],
+ '중형':[120,10,1250,2100,2000,3000],'대형1':[140,15,1375,2200,2400,4000],
+ '대형2':[160,20,1375,4100,2400,5500],'특대형':[250,30,1375,5600,2400,9500]
+};
+const COST_KEYS=['promoIn','promoShip','regIn','regShip'];
+const DEFAULTS={price:20000,cogs:8000,category:Object.keys(CATEGORIES).find(k=>CATEGORIES[k]===10.8),
+ size:'소형',vat:true,qty:300,serviceThresholdHigh:false,monthlyReturns:0,monthlyStorage:0,
+ saver:false,saverVat:false,courier:3000,packaging:500,perReturnCost:3000};
+DEFAULTS.feeRate=CATEGORIES[DEFAULTS.category];
+COST_KEYS.forEach((k,i)=>DEFAULTS[k]=SIZES[DEFAULTS.size][i+2]);
+const round=Math.round, round1=n=>round(n*10)/10||0;
+const comma=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,',');
+function ddayInfo(todayIso){
+ const date=/^\d{4}-\d\d-\d\d$/.test(todayIso)?Date.parse(todayIso+'T00:00:00Z'):NaN;
+ if(!Number.isFinite(date)||new Date(date).toISOString().slice(0,10)!==todayIso)
+   throw new RangeError('한국 기준 날짜를 확인하세요.');
+ const days=(Date.parse(DEADLINE_ISO+'T00:00:00Z')-date)/86400000;
+ const passed=days<0;
+ return {days,state:passed?'passed':'open',promoEnded:passed,promotionEnded:passed,
+ label:passed?'동의 기한(2027-01-31)이 지났습니다. 프로모션도 종료·연장되었을 수 있으니 Wing 공지와 정산 내역을 확인하세요.':days===0?'D-DAY':'D-'+days};
+}
+function normalize(raw){
+ const x={...DEFAULTS};
+ for(const [k,v] of Object.entries(DEFAULTS)){
+   if(typeof v==='boolean') x[k]=typeof raw[k]==='boolean'?raw[k]:v;
+   if(typeof v==='number'){
+     const n=Number(raw[k]===undefined?v:raw[k]);
+     const max=k==='price'?10000000:k==='qty'?100000:k==='feeRate'?30:10000000000;
+     const bounded=Number.isFinite(n)?Math.max(0,Math.min(max,n)):0;
+     x[k]=k==='feeRate'?round1(bounded):round(bounded);
+   }
+ }
+ if(Object.hasOwnProperty.call(CATEGORIES,raw.category))x.category=String(raw.category);
+ if(Object.hasOwnProperty.call(SIZES,raw.size))x.size=String(raw.size);
+ if(raw.feeRate===undefined)x.feeRate=CATEGORIES[x.category]??DEFAULTS.feeRate;
+ COST_KEYS.forEach((k,i)=>{if(raw[k]===undefined)x[k]=SIZES[x.size][2+i]});
+ return x;
+}
+function compute(raw={}){
+ const x=normalize(raw), {price,cogs,qty,feeRate,size}=x;
+ if(!price)return {valid:false};
+ const vatF=x.vat?1.1:1;
+ const fee=round(price*feeRate/100*vatF);
+ const logistics=(a,b)=>round((a+b)*vatF);
+ const lp=logistics(x.promoIn,x.promoShip),lr=logistics(x.regIn,x.regShip);
+ // 합계 반올림에 따른 1원 차이는 배송비에서 조정
+ const inPromo=round(x.promoIn*vatF),inRegular=round(x.regIn*vatF);
+ const cp=price-fee-lp-cogs,cr=price-fee-lr-cogs;
+ const deltaContribution=Math.min(0,cr-cp),deltaNet=deltaContribution*qty||0;
+ const promoAboveRegular=lp>lr,lowPriceNotice=price<14000;
+ const revenue=price*qty,threshold=x.serviceThresholdHigh?5000000:1000000;
+ const serviceFee=revenue>=threshold?55000:0;
+ const serviceFeeRatePct=revenue?round1(serviceFee/revenue*100):0;
+ const billed=x.monthlyReturns+x.monthlyStorage,subscription=x.saverVat?108900:99000;
+ const returnsStorage=x.saver?0:billed,saverFee=x.saver?subscription:0;
+ const fixed=serviceFee+returnsStorage+saverFee;
+ const monthlySaving=billed-subscription;
+ const rawCount=x.perReturnCost?20+subscription/x.perReturnCost:null;
+ const divisor=1-feeRate/100*vatF;
+ const breakevenPromoPrice=round((cogs+lp)/divisor),breakevenRegularPrice=round((cogs+lr)/divisor);
+ // 지금이 적자면 이익 유지가가 아니라 정가 기준 손익분기가를 제시한다. 정가가 더 싼 역전 입력이면 인하를 권하지 않는다.
+ const targetIsBreakeven=cp<=0&&!promoAboveRegular;
+ let targetPrice=targetIsBreakeven?breakevenRegularPrice:Math.max(0,round((cogs+lr+cp)/divisor));
+ if(promoAboveRegular)targetPrice=price;
+ const targetPriceDiff=targetPrice-price;
+ const sellerCost=x.courier+x.packaging;
+ const sizes=Object.keys(SIZES), smaller=sizes[sizes.indexOf(size)-1];
+ let downgrade=null;
+ if(smaller){
+   // 사용자가 수정한 정가 물류비를 그대로 기준으로 삼고, 아래 등급은 표 값과 비교한다.
+   const lowerTotal=SIZES[smaller][4]+SIZES[smaller][5];
+   const perUnitSaving=round((x.regIn+x.regShip-lowerTotal)*vatF);
+   if(perUnitSaving>0)downgrade={fromSize:size,toSize:smaller,perUnitSaving,monthlySaving:perUnitSaving*qty||0};
+ }
+ const warnings=[],notices=[];
+ const warn=(code,text,level='warn')=>warnings.push({code,level,text});
+ if(cp<0||cr<0)warn('loss',(cp<0?'프로모션':'정가')+' 기준 팔수록 손해. 판매가·원가·물류비를 확인하세요. 손익분기 판매가 · 지금 '+comma(breakevenPromoPrice)+'원 / 정가 '+comma(breakevenRegularPrice)+'원');
+ if(raw.feeRate>30)warn('rate','30%로 제한했습니다. Wing의 실제 요율을 확인하세요');
+ if(promoAboveRegular)warn('inverted','정가가 프로모션보다 낮습니다 — 입력값 확인 (감소액은 0원으로 표시)');
+ if(serviceFee)warn('service','판매자서비스이용료 월 55,000원 차감 · 매출 대비 '+serviceFeeRatePct.toFixed(1)+'%','info');
+ else if(revenue>=threshold*.9)warn('near','기준액('+(x.serviceThresholdHigh?'500만원':'100만원')+')을 넘으면 월 55,000원('+(x.serviceThresholdHigh?'1.1':'5.5')+'%)이 붙습니다. 기준액과 같아도 부과됩니다.','amber');
+ if(x.saver&&monthlySaving<0)warn('saver','세이버 절감액이 구독료보다 작아 지금은 손해(월 −'+comma(-monthlySaving)+'원)');
+ if(lowPriceNotice)notices.push({code:'low',text:'14,000원 미만 저가 상품 입출고+배송비 추가 할인(일부 카테고리, 2027-01-31까지) 대상일 수 있음 — Wing 확인'});
+ if(!x.vat)notices.push({code:'vat',text:'VAT 포함 금액으로 입력됨'});
+ return {valid:true,inputs:x,dday:ddayInfo(raw.todayIso??'2026-12-26'),warnings,notices,promoAboveRegular,lowPriceNotice,
+ perUnit:{feePromo:fee,feeRegular:fee,inPromo,shipPromo:lp-inPromo,inRegular,shipRegular:lr-inRegular,
+ logisticsPromo:lp,logisticsRegular:lr,contributionPromo:cp,contributionRegular:cr,
+ marginPromoPct:round1(cp/price*100),marginRegularPct:round1(cr/price*100),deltaContribution},
+ monthly:{revenue,serviceFee,serviceFeeRatePct,threshold,returnsStorage,saverFee,
+ contributionPromo:cp*qty||0,contributionRegular:cr*qty||0,feePromo:fee*qty||0,feeRegular:fee*qty||0,
+ logisticsPromo:lp*qty||0,logisticsRegular:lr*qty||0,cogsPromo:cogs*qty||0,netPromo:cp*qty-fixed||0,netRegular:cr*qty-fixed||0,deltaNet},
+ response:{targetPrice,targetPriceDiff,targetPriceDiffPct:round1(targetPriceDiff/price*100),
+ breakevenPromoPrice,breakevenRegularPrice,targetIsBreakeven,perUnitDrop:deltaContribution,monthlyDrop:deltaNet,downgrade},
+ seller:{sellerCost,contributionSeller:price-fee-sellerCost-cogs,rocketVsSellerPromo:lp-sellerCost,
+ rocketVsSellerRegular:lr-sellerCost,breakevenCourierPromo:lp-x.packaging,breakevenCourierRegular:lr-x.packaging,
+ promoCheaperBy:Math.abs(lp-sellerCost),regularCheaperBy:Math.abs(lr-sellerCost)},
+ saver:{monthlySaving,breakevenReturns:rawCount===null?null:Math.ceil(rawCount),
+ breakevenReturnsRaw:rawCount,active:x.saver,fee:subscription}};
+}
+globalThis.RGCalc={VERSION,DEADLINE_ISO,DEADLINE_END_KST,CATEGORIES,SIZES,COST_KEYS,DEFAULTS,compute,normalize,ddayInfo};
+})();
+</script>
+<script id="rg-ui">
+(() => {
+'use strict';
+// 수익화 설정 · 발급 또는 등록 완료된 주소만 입력하세요. 빈 칸이면 숨깁니다.
+const MONETIZATION = { coupangPartnersUrl: '', kmongUrl: '' };
+const $=id=>document.getElementById(id), key='rg2027:v1';
+const {CATEGORIES,SIZES,COST_KEYS,DEFAULTS,compute,normalize,ddayInfo}=RGCalc;
+const fmt=n=>n.toLocaleString('ko-KR').replace('-','−'),won=n=>fmt(n)+'원';
+const pct=n=>n.toFixed(1).replace('-','−')+'%';
+const change=n=>(n>0?'+':'')+won(n)+(n<0?' ▼':n>0?' ▲':'');
+const today=()=>new Date(Date.now()+32400000).toISOString().slice(0,10);
+function deadline(){
+ const d=ddayInfo(today());
+ $('deadline').textContent=d.promoEnded?'동의 기한(2027-01-31) 경과':d.days===0?'오늘(2027-01-31) 동의 마감':'2027-01-31 동의 마감까지 '+d.label;
+ $('strip').hidden=!d.promoEnded;
+ if(d.promoEnded)$('strip').textContent=d.label;
+}
+deadline();
+setInterval(deadline,60000);
+document.addEventListener('visibilitychange',deadline);
+$('checklist').open=matchMedia('(min-width:860px)').matches;
+for(const [id,url] of [['partners',MONETIZATION.coupangPartnersUrl],['kmong',MONETIZATION.kmongUrl]]){
+ if(url.trim()){
+   $(id).querySelector('a').href=url;
+   $(id).hidden=false;
+ }
+}
+const groups=[
+ ['상품',[
+ ['price','판매가','고객 최종 결제 금액입니다. 쿠폰 적용 후 결제 내역을 확인하세요. 최대 1,000만원입니다.'],
+ ['cogs','상품 원가','매입·제조 명세서의 한 개당 원가를 입력하세요.'],
+ ['category','카테고리','공개표(2019년)와 공식 안내(2025년) 기준입니다. 생활용품은 자료가 엇갈리므로 Wing 확인이 필요합니다.',true],
+ ['feeRate','판매수수료율','Wing에서 세부 카테고리 요율을 확인하세요. 0~30%에서 소수 첫째 자리까지 입력할 수 있습니다.',true],
+ ],'판매가는 쿠폰 적용 후 고객 최종 결제 금액, 원가는 상품 한 개의 매입·제조 비용입니다.'],
+ ['로켓그로스',[
+ ['size','사이즈','포장 후 세 변 합과 무게를 모두 확인하세요. 선택하면 아래 비용 네 개가 표 기준으로 바뀝니다.',true],
+ ['promoIn','입출고비(프로모션)','쿠팡 비용 안내의 시작가입니다. Wing에서 확인하세요.'],
+ ['promoShip','배송비(프로모션)','공식 안내마다 시작가가 다릅니다. Wing에서 확인하세요.'],
+ ['regIn','입출고비(정가)','2025년 요금 개편 정리 기준입니다. 계약서 확인이 필요합니다.'],
+ ['regShip','배송비(정가)','2025년 요금 개편 공지와 외부 정리 기준입니다. 실제 정가는 Wing에서 확인하세요.'],
+ ['vat','VAT 별도(×1.1)','공식 비용 안내에 따라 판매수수료와 로켓그로스 물류비에 10%를 더합니다.']
+ ],"다른 공식 안내의 배송 시작가는 더 낮습니다(극소형 1,125원~). Wing '예상 비용 계산하기'의 내 금액이 우선입니다."],
+ ['월 운영',[
+ ['qty','월 판매 수량','Wing의 월 판매량을 확인하세요. 최대 100,000개입니다.',true],
+ ['serviceThresholdHigh','가전·컴퓨터·디지털(기준 5,000,000원)','기본 기준은 월 100만원입니다. 500만원 특례 적용 여부를 Wing에서 확인하세요.'],
+ ['monthlyReturns','월 반품 회수·재입고비 실청구액','최근 3개월 평균을 입력하세요. 무료 혜택 차감 후 Wing 청구액 기준입니다.',true],
+ ['monthlyStorage','월 보관비 실청구액','무료 기간을 제외하고 실제 청구된 월 보관비를 확인하세요.',true],
+ ['saver','세이버 가입','반품·보관비가 모두 면제된다고 가정합니다. 실제 면제 범위는 가입 조건을 확인하세요.'],
+ ['saverVat','세이버 구독료 VAT 별도(108,900원)로 보기','기본 구독료 99,000원과 별도 과세 여부를 Wing에서 확인하세요.']
+ ],'반품비는 최근 3개월 평균입니다. 월 20건 반품 무료, 보관 30/45일 무료 한도는 바뀔 수 있으니 실청구액을 입력하세요. 세이버는 공식 페이지에 VAT 별도 표기가 엇갈림 — Wing 청구서 확인'],
+ ['판매자배송',[
+ ['courier','택배비(판매자배송, 편도 실지출)','택배 계약서의 편도 실지출을 입력하세요.',true],
+ ['packaging','포장비','박스·완충재 등 한 건당 실제 지출을 입력하세요.',true],
+ ['perReturnCost','반품 1건당 회수+재입고 비용(선택)','세이버 본전 추정용입니다. Wing 청구 내역을 확인하세요. 0원이면 건수를 계산하지 않습니다.',true]
+ ],'택배비와 포장비에는 VAT를 추가하지 않습니다. 반품 건당 비용은 세이버 비교에만 사용합니다.']
+];
+function field([id,label,note,wide]){
+ const check=typeof DEFAULTS[id]==='boolean',select=id==='size'||id==='category';
+ const help='<button type="button" class="helpBtn" aria-label="'+label+' 도움말" aria-expanded="false" aria-controls="help-'+id+'">ⓘ</button>';
+ const control=check?'<input type="checkbox" id="'+id+'">':'';
+ let entry='';
+ if(select){
+   const options=id==='size'?Object.entries(SIZES).map(([name,[cm,kg]])=>[name,name+' · 세 변 합 ≤'+cm+'cm · ≤'+kg+'kg']):
+     Object.entries(CATEGORIES).map(([name,r])=>[name,r===null?name:r.toFixed(1)+'% · '+name]);
+   entry='<select id="'+id+'">'+options.map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('')+'</select>';
+ }else if(!check){
+   const unit=id==='qty'?'개':id==='feeRate'?'%':'원';
+   entry='<div class="entry"><input type="text" autocomplete="off" inputmode="'+(id==='feeRate'?'decimal':'numeric')+'" id="'+id+'" aria-describedby="unit-'+id+'"><span id="unit-'+id+'">'+unit+'</span></div>';
+ }
+ return '<div class="'+(wide||check?'wide':'')+'"><div class="'+(check?'check':'headline')+'"><label for="'+id+'">'+control+label+'</label>'+help+'</div><p class="help" id="help-'+id+'" hidden>'+note+'</p>'+entry+'</div>';
+}
+function card(i,title,body){
+ return '<article class="card"><h3><span>0'+i+'</span>'+title+'</h3>'+body+'</article>';
+}
+$('forms').innerHTML=groups.map(([title,fields,note],i)=>card(i+1,title,'<div class="fields">'+fields.map(field).join('')+'</div><p class="note">'+note+'</p>')).join('');
+$('forms').addEventListener('click',e=>{
+ const btn=e.target.closest('.helpBtn');
+ if(!btn)return;
+ const p=$(btn.getAttribute('aria-controls'));
+ p.hidden=!p.hidden;
+ btn.setAttribute('aria-expanded',String(!p.hidden));
+});
+const keys=Object.keys(DEFAULTS);
+function put(k,v){
+ const el=$(k);
+ if(el.type==='checkbox')el.checked=v;
+ else el.value=k==='feeRate'?v.toFixed(1):typeof v==='number'?fmt(v):v;
+}
+function fill(x){keys.forEach(k=>put(k,x[k]))}
+function read(){
+ const x={todayIso:today()};
+ for(const k of keys){
+   const el=$(k);
+   x[k]=el.type==='checkbox'?el.checked:el.type==='text'?Number(el.value.replaceAll(',','')):el.value;
+ }
+ return x;
+}
+function table(rows,regHead='정가 가정'){
+ return '<div class="tableWrap"><table><thead><tr><th scope="col">항목 (원)</th><th scope="col">프로모션</th><th scope="col">'+regHead+'</th></tr></thead><tbody>'+
+ rows.map(([label,a,b=a,em=false])=>'<tr class="'+(em?'em':'')+'"><th scope="row">'+label+'</th>'+[a,b].map(n=>'<td>'+(typeof n==='number'?fmt(n):n)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+}
+const pair=(a,b)=>'<div class="pair"><span>'+a+'</span><b>'+b+'</b></div>';
+const note=t=>'<p class="note">'+t+'</p>';
+const winner=n=>n===0?'비용 동일':(n>0?'판매자배송 ':'로켓그로스 ')+won(Math.abs(n))+' 유리';
+let summary='',timer,overRate=false;
+function render(save=false){
+ const x=read(),r=compute(x);
+ if(save)try{localStorage.setItem(key,JSON.stringify(normalize(x)))}catch{}
+ $('copyStatus').textContent='';
+ $('manualBox').hidden=true;
+ $('results').hidden=$('copy').disabled=$('print').disabled=!r.valid;
+ if(!r.valid){
+   $('hero').innerHTML='<p class="band">판매가를 입력하면 바로 계산됩니다</p>';
+   $('alerts').textContent=$('details').textContent=summary='';
+   $('miniBar').hidden=true;
+   document.body.classList.remove('hasMini');
+   return;
+ }
+ const {inputs:i,perUnit:u,monthly:m,response:a,seller:s,saver:v}=r;
+ const cp=u.contributionPromo,cr=u.contributionRegular,ended=r.dday.promoEnded;
+ const scale=Math.max(1,cp,cr,0);
+ const regHead=ended?'정가 적용':'정가 가정';
+ function hero(label,value,margin,monthly,current){
+   return '<article><div class="caption">'+label+'</div><strong class="big '+(value<0?'negative':current?'accent':'')+'">'+fmt(value)+'<i>원</i></strong>'+
+   '<div class="track" aria-hidden="true"><b class="'+(current?'current':'')+'" style="width:'+Math.max(0,value)/scale*100+'%"></b></div>'+
+   '<small>마진 '+pct(margin)+'</small><small>월 순이익 <b>'+won(monthly)+'</b></small></article>';
+ }
+ $('hero').innerHTML='<div class="compare">'+hero(ended?'프로모션 적용 시 1개 남는 돈':'지금 1개 남는 돈',cp,u.marginPromoPct,m.netPromo,true)+
+ '<span class="arrow" aria-hidden="true">→</span>'+hero(ended?'정가 적용 1개 남는 돈':'2027-02-01 정가 전환 가정',cr,u.marginRegularPct,m.netRegular,false)+
+ '</div><div class="band"><b>프로모션 대비 건당 '+change(u.deltaContribution)+'</b><strong>프로모션 대비 월 '+change(m.deltaNet)+'</strong></div>';
+ if(overRate&&!r.warnings.some(w=>w.code==='rate'))r.warnings.push({level:'warn',text:'30%로 제한했습니다. Wing의 실제 요율을 확인하세요'});
+ const prefix=lvl=>lvl==='warn'?'주의 · ':lvl==='amber'?'경계 · ':'';
+ $('alerts').innerHTML=[...r.warnings,...r.notices].map(w=>'<p class="'+(w.level||'info')+'">'+prefix(w.level)+w.text+'</p>').join('');
+ const d=a.downgrade;
+ const courier=n=>n>0?won(n):'0원(포장비만으로 초과)';
+ const diffTxt=a.targetPriceDiff===0?'변동 없음':change(a.targetPriceDiff)+' ('+(a.targetPriceDiffPct>0?'+':'')+pct(a.targetPriceDiffPct)+')';
+ const targetBlock=a.targetIsBreakeven
+  ?'<div class="highlight">손익분기 판매가 (정가 기준 · 지금은 손실)<strong>'+won(a.targetPrice)+'</strong>'+diffTxt+'</div>'
+  :'<div class="highlight">건당 공헌이익 유지 판매가<strong>'+won(a.targetPrice)+'</strong>'+diffTxt+'</div>';
+ $('details').innerHTML=card(1,'1건 손익',table([
+ ['판매가',i.price],['판매수수료 '+pct(i.feeRate),u.feePromo],['입출고비',u.inPromo,u.inRegular],
+ ['배송비',u.shipPromo,u.shipRegular],['물류비 소계',u.logisticsPromo,u.logisticsRegular],['상품 원가',i.cogs],
+ ['건당 공헌이익',cp,cr,true],['마진율',pct(u.marginPromoPct),pct(u.marginRegularPct)]
+ ],regHead)+pair('프로모션 대비',change(u.deltaContribution))+note((i.vat?'판매수수료·물류비에 VAT 10% 반영':'VAT 포함 금액으로 입력됨')+' · 원 단위 반올림 차이는 배송비에 반영합니다.'))+
+ card(2,'월 손익 · '+fmt(i.qty)+'개',table([
+ ['월 매출',m.revenue],['판매수수료',m.feePromo],['물류비',m.logisticsPromo,m.logisticsRegular],
+ ['상품 원가',m.cogsPromo],['판매자서비스이용료',m.serviceFee],['반품·보관 실청구액',m.returnsStorage],
+ ['세이버 구독료',m.saverFee],['월 순이익',m.netPromo,m.netRegular,true]
+ ],regHead)+pair('프로모션 대비',change(m.deltaNet))+note('서비스이용료 기준 월 '+won(m.threshold)+' 이상 · 광고비·인건비·세금 제외 · 입력한 비용만 반영한 추정치입니다.'))+
+ card(3,'2027-02-01 이후 대응',targetBlock+
+ pair('손익분기 판매가 · 지금',won(a.breakevenPromoPrice))+pair('손익분기 판매가 · 정가',won(a.breakevenRegularPrice))+
+ pair('건당 감소액',change(a.perUnitDrop))+pair('월 감소액',change(a.monthlyDrop))+
+ (d?pair('포장 '+d.fromSize+' → '+d.toSize+' 절약액','건당 '+won(d.perUnitSaving)+' · 월 '+won(d.monthlySaving)):'')+
+ note('판매수수료율과 물류비가 그대로일 때의 추정 판매가입니다. 이익금(원)을 그대로 유지하는 기준이며 마진율(%)은 소폭 낮아집니다.'+(d?' · 포장 절약액은 입력한 정가 물류비와 아래 등급 표를 비교한 값입니다.':'')))+
+ card(4,'판매자배송 비교와 세이버 본전',
+ pair('판매자배송 택배비 + 포장비',won(s.sellerCost))+pair('로켓 프로모션 '+won(u.logisticsPromo),winner(s.rocketVsSellerPromo))+
+ pair('로켓 정가 '+won(u.logisticsRegular),winner(s.rocketVsSellerRegular))+
+ pair('손익분기 택배비 · 지금 / 정가',courier(s.breakevenCourierPromo)+' / '+courier(s.breakevenCourierRegular))+
+ pair('판매자배송 건당 공헌이익',won(s.contributionSeller))+
+ pair('월 실청구액 / 구독료',won(i.monthlyReturns+i.monthlyStorage)+' / '+won(v.fee))+
+ pair('세이버 가입 '+(v.monthlySaving>0?'유리':v.monthlySaving<0?'불리':'본전'),'월 '+change(v.monthlySaving))+
+ (v.breakevenReturns===null?note('건당 반품 비용을 입력하면 본전 건수가 표시됩니다.'):pair('보관비 제외 본전 반품 수','월 '+fmt(v.breakevenReturns)+'건'))+
+ note('월 반품 20건 무료와 가입 시 반품·보관 비용 전액 면제를 가정합니다.'));
+ $('printMeta').textContent='기준: 판매가 '+won(i.price)+' · 원가 '+won(i.cogs)+' · '+i.category+' '+pct(i.feeRate)+' · '+i.size+' · VAT '+(i.vat?'별도(×1.1)':'포함')+' · 월 '+fmt(i.qty)+'개 · 자료 확인일 2026-12-26 · 참고용 추정치이며 실제 요율·비용은 쿠팡 Wing 공지·계약서를 확인하세요 · 쿠팡과 무관한 독립 도구';
+ $('miniText').textContent='지금 '+won(cp)+' → '+regHead+' '+won(cr)+' · 월 '+change(m.deltaNet);
+ $('miniBar').hidden=false;
+ document.body.classList.add('hasMini');
+ summary='로켓그로스 손익 추정 · 판매가 '+won(i.price)+', 월 '+fmt(i.qty)+'개 기준 프로모션 건당 '+won(cp)+'(마진 '+pct(u.marginPromoPct)+'), 월 '+won(m.netPromo)+'에서 '+(ended?'정가 적용 시 ':'2027-02-01 정가 가정 시 ')+'건당 '+won(cr)+'(마진 '+pct(u.marginRegularPct)+'), 월 '+won(m.netRegular)+'입니다. 월 감소액 '+change(m.deltaNet)+', '+(a.targetIsBreakeven?'손익분기 판매가(정가 기준) ':'건당 이익 유지 판매가 ')+won(a.targetPrice)+', 정가 비교 시 '+winner(s.rocketVsSellerRegular)+', 세이버 월 절감액 '+change(v.monthlySaving)+'. '+r.warnings.filter(w=>w.level!=='info').map(w=>w.text).join(' ');
+}
+function formatInput(el){
+ const rate=el.id==='feeRate',old=el.value;
+ const pos=old.slice(0,el.selectionStart).replaceAll(',','').length;
+ const digits=old.replaceAll(',','');
+ if(!digits)return;
+ const n=Number(digits);
+ if(rate){
+   overRate=n>30;
+   if(!Number.isFinite(n))return;
+   el.value=n<=30?digits:normalize({feeRate:n}).feeRate.toFixed(1);
+ }else{
+   el.value=fmt(normalize({[el.id]:n})[el.id]);
+ }
+ let cursor=0,count=0;
+ while(cursor<el.value.length&&count<pos)if(el.value[cursor++]!==',')count++;
+ el.setSelectionRange(cursor,cursor);
+}
+const forms=$('forms');
+forms.addEventListener('beforeinput',e=>{
+ const el=e.target;
+ if(el.type!=='text'||!e.data)return;
+ const next=el.value.slice(0,el.selectionStart)+e.data+el.value.slice(el.selectionEnd);
+ if(!(el.id==='feeRate'?/^\d{0,3}(\.\d?)?$/:/^[\d,]{0,18}$/).test(next))e.preventDefault();
+});
+forms.addEventListener('input',e=>{
+ const el=e.target;
+ if(el.type==='text'){
+   if(el.id==='feeRate'){
+     overRate=false;
+     $('category').value='직접 입력';
+     el.value=el.value.replace(/[^\d.]/g,'').replace(/(\..*)\./g,'$1');
+   }else{
+     el.value=el.value.replace(/[^\d]/g,'');
+   }
+   formatInput(el);
+ }
+ if(el.id==='category'&&CATEGORIES[el.value]!==null){
+   overRate=false;
+   put('feeRate',CATEGORIES[el.value]);
+ }
+ if(el.id==='size')COST_KEYS.forEach((k,j)=>put(k,SIZES[el.value][j+2]));
+ clearTimeout(timer);
+ timer=setTimeout(()=>render(true),250);
+});
+forms.addEventListener('focusout',e=>{
+ const el=e.target;
+ if(el.type!=='text')return;
+ if(el.id==='feeRate')overRate=false;
+ put(el.id,normalize(read())[el.id]);
+ clearTimeout(timer);
+ render(true);
+});
+function flush(){
+ clearTimeout(timer);
+ render(true);
+}
+$('reset').onclick=()=>{
+ clearTimeout(timer);
+ overRate=false;
+ try{localStorage.removeItem(key)}catch{}
+ fill(DEFAULTS);
+ render();
+ $('copyStatus').textContent='기본값으로 복원했습니다.';
+};
+$('print').onclick=()=>{flush();if(summary)window.print()};
+$('copy').onclick=async()=>{
+ flush();
+ if(!summary)return;
+ let ok=false;
+ try{await navigator.clipboard.writeText(summary);ok=true}
+ catch{
+   $('manualBox').hidden=false;
+   $('manual').value=summary;
+   $('manual').focus();
+   $('manual').select();
+   $('copyStatus').textContent='아래 상자에 표시된 내용을 길게 눌러 복사하세요.';
+   try{ok=document.execCommand('copy')}catch{ok=false}
+   if(ok)$('manualBox').hidden=true;
+ }
+ if(ok)$('copyStatus').textContent='결과를 복사했습니다.';
+};
+let initial=DEFAULTS;
+try{initial=normalize(JSON.parse(localStorage.getItem(key))||{})}catch{}
+fill(initial);
+render();
+})();
+</script>
+</body>
+</html>
