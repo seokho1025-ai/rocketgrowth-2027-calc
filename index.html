@@ -178,6 +178,7 @@ input[type=text],select{width:100%;font-size:16px;background:var(--bg)}
 input[type=text]{text-align:right;padding:8px 32px 8px 5px;font-weight:600}
 select{text-overflow:ellipsis}
 .card .note{margin-top:10px}
+#offers .card p{margin-top:8px}
 .tableWrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:14px;font-size:13px}
 th,td{text-align:right;border-bottom:1px solid var(--line);padding:8px 2px}
@@ -422,7 +423,7 @@ globalThis.RGCalc={VERSION,DEADLINE_ISO,DEADLINE_END_KST,CATEGORIES,SIZES,COST_K
 (() => {
 'use strict';
 // 수익화 설정 · 발급 또는 등록 완료된 주소만 입력하세요. 빈 칸이면 숨깁니다.
-const MONETIZATION = { coupangPartnersUrl: '', kmongUrl: '' };
+const MONETIZATION = { coupangPartnersUrl: '', kmongUrl: 'https://kmong.com/@%EA%BB%8C%ED%82%A4' };
 const $=id=>document.getElementById(id), key='rg2027:v1';
 const {CATEGORIES,SIZES,COST_KEYS,DEFAULTS,compute,normalize,ddayInfo}=RGCalc;
 const fmt=n=>n.toLocaleString('ko-KR').replace('-','−'),won=n=>fmt(n)+'원';

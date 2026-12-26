@@ -87,11 +87,11 @@
 결과 아래의 두 영역은 기본적으로 숨겨져 있습니다. `index.html`의 `rg-ui`에서 다음 설정을 찾습니다.
 
 ```js
-const MONETIZATION = { coupangPartnersUrl: '', kmongUrl: '' };
+const MONETIZATION = { coupangPartnersUrl: '', kmongUrl: 'https://kmong.com/@%EA%BB%8C%ED%82%A4' };
 ```
 
 - `coupangPartnersUrl`에 실제 발급받은 쿠팡 파트너스 링크를 넣습니다. 링크의 `rel="sponsored noopener"`와 바로 아래 공정위 광고 고지 문구를 유지합니다.
-- `kmongUrl`에는 크몽 등록 완료 후 공개된 상품 주소를 넣습니다.
+- `kmongUrl`은 현재 크몽 상품 승인 전이라 전문가 프로필(`https://kmong.com/@껌키`, 인코딩 `@%EA%BB%8C%ED%82%A4`)로 연결합니다. 상품(#996562·#996503) 승인 후 공개된 상품 주소로 바꿉니다.
 - 각 주소를 빈 문자열로 두면 해당 CTA만 숨겨집니다. 게시 전 링크 대상과 최신 고지 요건을 확인합니다.
 
 > 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.
